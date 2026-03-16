@@ -1,0 +1,14 @@
+/Users/shamekagee/Documents/RocketCalculator/bin/Debug/net10.0/RocketCalculator
+/Users/shamekagee/Documents/RocketCalculator/bin/Debug/net10.0/RocketCalculator.deps.json
+/Users/shamekagee/Documents/RocketCalculator/bin/Debug/net10.0/RocketCalculator.runtimeconfig.json
+/Users/shamekagee/Documents/RocketCalculator/bin/Debug/net10.0/RocketCalculator.dll
+/Users/shamekagee/Documents/RocketCalculator/bin/Debug/net10.0/RocketCalculator.pdb
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/RocketCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/RocketCalculator.AssemblyInfoInputs.cache
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/RocketCalculator.AssemblyInfo.cs
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/RocketCalculator.csproj.CoreCompileInputs.cache
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/RocketCalculator.dll
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/refint/RocketCalculator.dll
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/RocketCalculator.pdb
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/RocketCalculator.genruntimeconfig.cache
+/Users/shamekagee/Documents/RocketCalculator/obj/Debug/net10.0/ref/RocketCalculator.dll
